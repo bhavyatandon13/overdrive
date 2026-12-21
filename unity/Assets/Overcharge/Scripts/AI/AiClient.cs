@@ -14,7 +14,7 @@ namespace Overcharge
     /// </summary>
     public class AiClient : MonoBehaviour
     {
-        const string DefaultSite = "https://overcharge-seven.vercel.app"; // used outside the browser (Editor, test builds)
+        const string DefaultSite = "https://overdrive-racer.vercel.app"; // used outside the browser (Editor, test builds)
         static AiClient instance;
 
         static AiClient Instance
